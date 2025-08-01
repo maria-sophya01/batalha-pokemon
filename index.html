@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Simulador de Batalha Pokémon</title>
+  <link rel="stylesheet" href="styles/style.css"/>
+</head>
+<body>
+  <h1> Simulador de Batalha Pokémon </h1>
+
+  <div id="escolha">
+    <p>Escolha seu Pokémon:</p>
+    <button onclick="escolher('pikachu')"> Pikachu</button>
+    <button onclick="escolher('bulbasaur')">Bulbasaur</button>
+    <button onclick="escolher('charmander')">Charmander</button>
+  </div>
+  <div id="batalha" style="display:none;">
+    <h2 id="titulo-batalha"></h2>
+    <div class="imagens">
+      <img id="img-jogador" src="" alt="Seu Pokémon"/>
+      <img id="img-cpu" src="" alt="Pokémon Inimigo"/>
+    </div>
+    <p id="status"></p>
+    <button id="botao-atacar" onclick="atacar()">Atacar</button>
+  </div>
+
+  <script src="src/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: rgba(124, 126, 128, 0.206);
+}
+h1 {
+ font-size: 30px;
+}
+
+
+.escolha {
+   background-color: rgb(220, 214, 214);
+}
+.batalha {
+    display: none;
+}
+.imagens {
+  background-color: aliceblue;
+}
+
+button {
+ border-radius: 5px;
+ border: 2px solid rgb(194, 193, 193);
+ margin: 15px;
+}
+button :hover{
+ border: 2px solid black;
+}
